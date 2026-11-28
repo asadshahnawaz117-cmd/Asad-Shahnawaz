@@ -46,7 +46,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
               Demande envoyée avec succès !
             </h3>
             <p className="text-xs text-slate-600 dark:text-slate-300 max-w-sm mx-auto leading-relaxed">
-              Un conseiller médical de l'équipe {doctorName ? `du Dr. ${doctorName}` : 'PrepEVC'} vous répondra à <strong>{email || 'votre email'}</strong> dans les 24 heures.
+              Un conseiller médical de l'équipe {doctorName ? `du Dr. ${doctorName}` : 'My Hospatal'} vous répondra à <strong>{email || 'votre email'}</strong> dans les 24 heures.
             </p>
             <button
               onClick={onClose}

@@ -226,7 +226,7 @@ export const TESTIMONIALS_DATA: Testimonial[] = [
     hospital: 'Praticienne associée au CHU de Lille',
     avatar: 'https://images.unsplash.com/photo-1594824813587-c5980a316c02?auto=format&fit=crop&w=200&q=80',
     rating: 5,
-    text: 'Grâce à PrepEVC, j’ai compris les subtilités du barème français. Les fiches de synthèse et les simulations d’oraux avec Dr. Perrin ont fait toute la différence. Aujourd’hui ma PAE est validée !'
+    text: 'Grâce à My Hospatal, j’ai compris les subtilités du barème français. Les fiches de synthèse et les simulations d’oraux avec Dr. Perrin ont fait toute la différence. Aujourd’hui ma PAE est validée !'
   },
   {
     id: 'test-2',
@@ -259,7 +259,7 @@ export const FAQ_DATA: FaqItem[] = [
     category: 'Général'
   },
   {
-    question: 'Quel est le taux de réussite des candidats PrepEVC ?',
+    question: 'Quel est le taux de réussite des candidats My Hospatal ?',
     answer: 'Sur la session 2024, 97% de nos candidats inscrits au cycle intensif ont été déclarés lauréats des EVC, et plus de 70% dès leur toute première tentative, contre une moyenne nationale de 28% tous candidats confondus.',
     category: 'Résultats'
   },
@@ -270,7 +270,7 @@ export const FAQ_DATA: FaqItem[] = [
   },
   {
     question: 'Les formations sont-elles éligibles à des financements ?',
-    answer: 'Oui, PrepEVC est un organisme de formation certifié. Nos programmes peuvent être pris en charge selon votre situation par le FIF-PL, les OPCO, les plans de formation des établissements de santé ou avec facilités de paiement en plusieurs fois sans frais.',
+    answer: 'Oui, My Hospatal est un organisme de formation certifié. Nos programmes peuvent être pris en charge selon votre situation par le FIF-PL, les OPCO, les plans de formation des établissements de santé ou avec facilités de paiement en plusieurs fois sans frais.',
     category: 'Financement'
   },
   {

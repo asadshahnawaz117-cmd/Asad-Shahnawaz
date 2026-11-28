@@ -23,7 +23,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLogin }) => {
                 </svg>
               </div>
               <span className="text-xl font-extrabold tracking-tight text-white">
-                Prep<span className="text-blue-500">EVC</span>
+                My <span className="text-blue-500">Hospatal</span>
               </span>
             </div>
 
@@ -100,7 +100,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLogin }) => {
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
           <div>
-            © {new Date().getFullYear()} PrepEVC. Tous droits réservés. Dédié à la réussite des confrères médecins.
+            © {new Date().getFullYear()} My Hospatal. Tous droits réservés. Dédié à la réussite des confrères médecins.
           </div>
           <div className="flex items-center gap-6">
             <span className="hover:text-slate-400 cursor-pointer">Mentions Légales</span>

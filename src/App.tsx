@@ -138,17 +138,6 @@ export default function App() {
       {/* Footer */}
       <Footer onOpenLogin={() => setIsLoginModalOpen(true)} />
 
-      {/* Floating Action Button for immediate access to the Neumorphic Login Page */}
-      <div className="fixed bottom-6 right-6 z-30">
-        <button
-          onClick={() => setIsLoginView(true)}
-          className="flex items-center gap-2.5 px-4 py-3 rounded-full bg-slate-900 text-white dark:bg-blue-600 font-bold text-xs shadow-2xl hover:scale-105 active:scale-95 transition-all cursor-pointer border-2 border-white/20"
-          title="Ouvrir la page de connexion neumorphique en plein écran"
-        >
-          <div className="w-2.5 h-2.5 rounded-full bg-blue-400 animate-ping" />
-          <span>Voir Page de Connexion (Image 2)</span>
-        </button>
-      </div>
 
       {/* Neumorphic Login Modal Popup (Exact to Image 2) */}
       {isLoginModalOpen && (

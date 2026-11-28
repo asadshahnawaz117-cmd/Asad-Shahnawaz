@@ -49,7 +49,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({ onOpenRegi
             Transparence & Rigueur
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-2 tracking-tight">
-            Ce qui <span className="text-blue-600">distingue PrepEVC</span> des autres formations
+            Ce qui <span className="text-blue-600">distingue My Hospatal</span> des autres formations
           </h2>
           <p className="mt-4 text-base text-slate-600 dark:text-slate-300">
             Comparez objectivement les piliers de notre accompagnement face aux préparations généralistes et au travail isolé.
@@ -81,7 +81,7 @@ export const ComparisonSection: React.FC<ComparisonSectionProps> = ({ onOpenRegi
               {/* Table Header */}
               <div className="grid grid-cols-12 bg-slate-50 dark:bg-slate-800/80 px-6 py-4 border-b border-slate-200 dark:border-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider">
                 <div className="col-span-8">Fonctionnalités & Garanties</div>
-                <div className="col-span-2 text-center text-blue-600 dark:text-blue-400">PrepEVC</div>
+                <div className="col-span-2 text-center text-blue-600 dark:text-blue-400">My Hospatal</div>
                 <div className="col-span-2 text-center text-slate-400">Autres</div>
               </div>
 

@@ -100,7 +100,7 @@ export const ResultsSection: React.FC<ResultsSectionProps> = ({ onOpenRegister }
               <div className="rounded-3xl overflow-hidden shadow-xl border-4 border-slate-100 dark:border-slate-800">
                 <img
                   src="/src/assets/images/medical_instructors_trio_1793878009537.jpg"
-                  alt="Équipe médicale de formateurs PrepEVC"
+                  alt="Équipe médicale de formateurs My Hospatal"
                   className="w-full h-80 sm:h-96 object-cover"
                   referrerPolicy="no-referrer"
                 />

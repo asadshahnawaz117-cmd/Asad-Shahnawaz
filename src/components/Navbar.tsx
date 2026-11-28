@@ -24,7 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
           <div className="flex items-center gap-2">
             <span className="font-semibold text-white/90">Design identique aux 2 images :</span>
-            <span className="hidden sm:inline text-white/80">Site PrepEVC (Image 1) & Page de Connexion Neumorphique (Image 2)</span>
+            <span className="hidden sm:inline text-white/80">Site My Hospatal (Image 1) & Page de Connexion Neumorphique (Image 2)</span>
           </div>
           <button
             onClick={onToggleView}
@@ -48,7 +48,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
           <div className="flex flex-col">
             <span className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
-              Prep<span className="text-blue-600">EVC</span>
+              My <span className="text-blue-600">Hospatal</span>
             </span>
             <span className="text-[10px] font-semibold text-slate-500 dark:text-slate-400 tracking-wider uppercase mt-0.5">
               PAE France

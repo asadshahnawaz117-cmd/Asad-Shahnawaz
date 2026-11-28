@@ -97,7 +97,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({
               Pour accéder à l'intégralité des 120 heures de cours et des fiches annales corrigées :
             </p>
             <p className="text-sm font-bold text-white mt-0.5">
-              Rejoignez l'espace de travail PrepEVC
+              Rejoignez l'espace de travail My Hospatal
             </p>
           </div>
 

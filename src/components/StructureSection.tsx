@@ -28,7 +28,7 @@ export const StructureSection: React.FC<StructureSectionProps> = ({ onOpenLogin 
           <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 bg-white dark:bg-slate-800">
             <img
               src="/src/assets/images/elearning_laptop_mockup_1793878009981.jpg"
-              alt="Plateforme e-learning PrepEVC"
+              alt="Plateforme e-learning My Hospatal"
               className="w-full h-auto object-cover max-h-[520px]"
               referrerPolicy="no-referrer"
             />

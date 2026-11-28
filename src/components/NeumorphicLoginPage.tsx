@@ -15,7 +15,7 @@ export const NeumorphicLoginPage: React.FC<NeumorphicLoginProps> = ({
   const [isDark, setIsDark] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
-  const [username, setUsername] = useState('dr.amina@prepevc.fr');
+  const [username, setUsername] = useState('dr.amina@myhospatal.fr');
   const [password, setPassword] = useState('EVC2024france!');
   const [isSignUp, setIsSignUp] = useState(false);
   const [fullName, setFullName] = useState('Dr. Amina Benali');
@@ -47,7 +47,7 @@ export const NeumorphicLoginPage: React.FC<NeumorphicLoginProps> = ({
         email: username,
         role: specialty || 'Médecin EVC 2024'
       };
-      setStatusMessage('Connexion réussie ! Bienvenue sur PrepEVC.');
+      setStatusMessage('Connexion réussie ! Bienvenue sur My Hospatal.');
       if (onLoginSuccess) {
         onLoginSuccess(authenticatedUser);
       }
@@ -94,7 +94,7 @@ export const NeumorphicLoginPage: React.FC<NeumorphicLoginProps> = ({
             }`}
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            <span>{isStandalonePage ? 'Retour au site PrepEVC' : 'Fermer la connexion'}</span>
+            <span>{isStandalonePage ? 'Retour au site My Hospatal' : 'Fermer la connexion'}</span>
           </button>
         )}
       </div>
@@ -451,7 +451,7 @@ export const NeumorphicLoginPage: React.FC<NeumorphicLoginProps> = ({
               PLAY &nbsp;·&nbsp; COMPETE &nbsp;·&nbsp; GROW TOGETHER
             </p>
             <p className="text-[9px] tracking-[0.15em] text-slate-400/70 dark:text-slate-600 font-medium uppercase mt-1">
-              PREPEVC · ACADÉMIE MÉDICALE PAE FRANCE
+              MY HOSPATAL · ACADÉMIE MÉDICALE PAE FRANCE
             </p>
           </div>
 
